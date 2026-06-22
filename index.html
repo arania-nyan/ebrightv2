@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore amazing animals from around the world with fun facts for all ages." />
+  <title>Wild World 🌍 — Amazing Animals of Earth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="hero">
+    <div class="hero__inner">
+      <h1 class="hero__title">Wild World <span aria-hidden="true">🌍</span></h1>
+      <p class="hero__subtitle">Discover the incredible animals we share our planet with — one amazing fact at a time.</p>
+      <button id="surprise-btn" class="btn btn--surprise" type="button">
+        <span aria-hidden="true">✨</span> Surprise me with a fact!
+      </button>
+      <p id="surprise-fact" class="hero__surprise" role="status" aria-live="polite"></p>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="controls" aria-label="Find animals">
+      <div class="search">
+        <label for="search-input" class="visually-hidden">Search animals</label>
+        <input
+          id="search-input"
+          class="search__input"
+          type="search"
+          placeholder="🔍 Search animals (try 'octopus' or 'jump')"
+          autocomplete="off"
+        />
+      </div>
+      <div id="filters" class="filters" role="group" aria-label="Filter by group"></div>
+    </section>
+
+    <p id="result-count" class="result-count" role="status" aria-live="polite"></p>
+
+    <section id="grid" class="grid" aria-label="Animals"></section>
+
+    <p id="no-results" class="no-results" hidden>
+      No animals found 🐾 — try a different word or pick a group above.
+    </p>
+  </main>
+
+  <footer class="footer">
+    <p>Made with curiosity for explorers of all ages.</p>
+    <p class="footer__note">
+      Photographs courtesy of <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>
+      via the Wikipedia API. Click any animal to read more on Wikipedia.
+    </p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
